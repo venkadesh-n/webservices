@@ -48,7 +48,7 @@
     .muted{color:var(--muted)}
 
     .about-wrap{background:#f7f2f0;padding:0}
-    .about-image{min-height:460px;background:url('/assets/team_meeting.png') center/cover no-repeat}
+    .about-image{min-height:460px;background:url('../assets/team_meeting.png') center/cover no-repeat}
     .experience-card{background:#fff;padding:60px;min-height:460px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
     .experience-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(107,88,215,.08),transparent 40%), radial-gradient(circle at 80% 30%,rgba(255,122,89,.08),transparent 35%);pointer-events:none}
     .experience-number{font-size:7rem;line-height:1;font-weight:700;background:linear-gradient(135deg,#73d8f8,#7a64df);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
@@ -499,4 +499,5 @@ transform:scale(1.1);
 .whatsapp-button {
   left: 20px;
   bottom: 30px
+
 }
